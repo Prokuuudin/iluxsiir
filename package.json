@@ -50,6 +50,6 @@
 		"avif-webp-checker": "^1.0.0",
 		"imask": "^7.6.1",
 		"scrollreveal": "^4.0.9",
-		"swiper": "^11.0.6"
+		"swiper": "^12.1.2"
 	}
 }
