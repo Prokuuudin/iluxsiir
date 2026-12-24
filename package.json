@@ -30,7 +30,6 @@
 		"gulp-webp-retina-html": "^1.2.0",
 		"i": "^0.3.7",
 		"imagemin-webp": "^6.0.1",
-		"npm": "^9.9.3",
 		"sass": "^1.63.4",
 		"style-loader": "^3.3.3",
 		"webpack-stream": "^7.0.0"
@@ -51,5 +50,8 @@
 		"imask": "^7.6.1",
 		"scrollreveal": "^4.0.9",
 		"swiper": "^12.1.2"
+	},
+	"overrides": {
+		"http-cache-semantics": "4.3.0"
 	}
 }
